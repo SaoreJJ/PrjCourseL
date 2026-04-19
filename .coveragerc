@@ -1,0 +1,22 @@
+[run]
+source = .
+omit =
+    */migrations/*
+    */tests/*
+    */venv/*
+    */__pycache__/*
+    manage.py
+    habit_tracker/settings.py
+    habit_tracker/wsgi.py
+    habit_tracker/asgi.py
+    telegram_bot/management/commands/start_bot.py
+
+[report]
+exclude_lines =
+    pragma: no cover
+    def __str__
+    def __repr__
+    if __name__ == .__main__.:
+    raise AssertionError
+    raise NotImplementedError
+    pass
